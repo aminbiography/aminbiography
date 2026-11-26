@@ -63,7 +63,7 @@
     </td>
    <td align="center">
       <a href="https://x.com/aminbiography" target="_blank" rel="noopener noreferrer">
-        <img src="https://raw.githubusercontent.com/aminbiography/github-algorithms/refs/heads/main/backup/X-Logo-Official.png" alt="X" 
+        <img src="https://raw.githubusercontent.com/aminbiography/Git-and-GitHub-Version-Control/refs/heads/main/Backup-Files/X-Logo-Official.png" alt="X" 
 width="30" height="30" />
       </a>
     </td>
@@ -75,7 +75,7 @@ width="30" height="30" />
     </td>
     <td align="center">
     <a href="https://medium.com/@aminbiography" target="_blank">
-      <img src="https://raw.githubusercontent.com/aminbiography/github-algorithms/main/backup/Medium-Logo-Official.jpeg" alt="Medium"
+      <img src="https://raw.githubusercontent.com/aminbiography/Git-and-GitHub-Version-Control/refs/heads/main/Backup-Files/Medium-Logo-Official.jpeg" alt="Medium"
   width="40" height="30"/>
     </a>
   </td>
